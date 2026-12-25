@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>のびろ！かがみもち</title>
+<meta name="description" content="タップで鏡餅をどこまで伸ばせる？ 成功するたびに加速する通常版と、3回のタイミングで9999mを狙う一発勝負版。">
+<style>
+@font-face{font-family:Mochi;src:url(data:font/woff2;base64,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);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#ffe9c3;color:#502d20;font-family:Mochi,sans-serif}
+#game,#view,canvas{position:absolute;inset:0;width:100%;height:100dvh;overflow:hidden}
+#view{background:url(winter.png) center/100% 100% no-repeat}
+canvas{pointer-events:none}
+h1{position:absolute;top:4%;left:50%;transform:translateX(-50%) rotate(-4deg);margin:0;font-size:min(10.7dvh,15vw);white-space:nowrap;line-height:1.15;letter-spacing:-.06em;font-weight:400;paint-order:stroke fill;-webkit-text-stroke:.16em #fff9eb;text-shadow:0 .10em #edbb75;filter:drop-shadow(0 .07em .02em #a6491421)}
+small{display:block;color:#d84624;font-size:.56em;text-align:center;letter-spacing:.015em;transform:rotate(-3deg);-webkit-text-stroke:.22em #fff9eb;text-shadow:0 .12em #edbb75;margin-bottom:.18em}
+small:before,small:after{content:"";display:inline-block;width:.11em;height:.8em;background:#e47c1f;border-radius:50%;transform:rotate(-37deg);margin:0 .5em;vertical-align:middle}
+small:after{transform:rotate(37deg)}
+nav{position:absolute;inset:auto 0 4.1%;display:flex;align-items:center;justify-content:center;gap:min(3.6vw,4dvh);font-size:min(3.4dvh,4.55vw)}
+a{--paint:#e95132;--shine:#ff8958;--shade:#963419;--line:#ffb68c;position:relative;display:flex;align-items:center;justify-content:center;gap:.56em;text-decoration:none;color:#fffaf1;background:var(--paint);width:min(13.1em,45vw);height:3.22em;border:.115em solid #502d20;border-radius:3em;padding-bottom:.08em;box-shadow:inset 0 .15em var(--shine),0 .17em var(--shade),0 .28em #502d20,0 .46em .1em #8e371a35;text-shadow:0 .08em var(--shade);outline-offset:.4em}
+a:after{position:absolute;content:"";inset:.17em;border:.055em dashed var(--line);border-radius:3em}
+a:last-child{--paint:#25775f;--shine:#4ca988;--shade:#155549;--line:#a5e0b7}
+a:hover{filter:brightness(1.09)}
+a:active{transform:translateY(.17em);box-shadow:0 .11em #502d20}
+a svg{width:1.55em;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+span{display:grid;justify-items:center;line-height:1.36}
+em{font:normal .48em/1.5 Mochi,sans-serif;letter-spacing:.01em;margin-top:.32em}
+@media(max-aspect-ratio:1/1){
+ h1{top:9%;font-size:min(11.7dvh,15.3vw)}
+ nav{bottom:5%;font-size:min(3.8dvh,4.7vw)}
+ a{height:3.75em;gap:.2em}
+ em{font-size:.52em}
+ a svg{width:1.22em}
+}
+@media(max-aspect-ratio:.7){
+ #view{background-image:url(portrait.png)}
+ #view:after{position:absolute;content:"";inset:74% 0 0;background:url(winter.png) center bottom/auto 430%}
+ nav{bottom:5.2%;flex-direction:column;gap:1.85dvh;font-size:min(2.7dvh,6.1vw)}
+ a{height:3.07em;width:min(76vw,13.2em);gap:.65em}
+ a svg{width:1.55em}
+ h1{top:7%;font-size:15vw}
+}
+@media(min-aspect-ratio:.701) and (max-aspect-ratio:1.4){#view{background-size:max(100%,135dvh) 100%}}
+</style>
+</head>
+<body>
+<main id="game">
+<div id="view"></div><canvas id="scene" aria-hidden="true"></canvas>
+<h1><small>のびろ！</small>かがみもち</h1>
+<nav aria-label="モードを選ぶ">
+ <a href="normal.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="3" width="13" height="34" rx="5"/><path d="M7 14H18M7 23H18"/><path d="M23 18L35 11V25Z" fill="#ffe397"/></svg><span>通常版<em>連続でどこまで伸びる？</em></span></a>
+ <a href="power.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 24Q20 43 35 24" stroke-dasharray="1 6"/><path d="M21 5L10 25"/><circle cx="21" cy="5" r="3"/><circle cx="10" cy="25" r="6" fill="#ffd869"/></svg><span>一発勝負<em>3回でめざせ9999m！</em></span></a>
+</nav>
+</main>
+<script>
+"use strict";
+const game=document.getElementById("game"),canvas=document.getElementById("scene"),ctx=canvas.getContext("2d");
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const ink="#492b21",phase="menu",flightMeters=0;
+let width,scale,portrait,mochiScale,base,paper;
+const clamp=v=>Math.min(1,Math.max(0,v)),ease=v=>(v=clamp(v),v*v*(3-2*v));
+"use strict";
+// Painting coordinates have a fixed height of 1000 and a centered x axis.
+function resize() {
+  const ratio = Math.min(devicePixelRatio || 1, 2.5);
+  canvas.width = Math.round(game.clientWidth * ratio);
+  canvas.height = Math.round(game.clientHeight * ratio);
+  scale = canvas.height / 1000;
+  width = canvas.width / scale;
+  portrait = width <= 1000;
+  base = 764;
+  mochiScale = Math.min(1, width / 630, portrait ? 0.78 : 0.96);
+  const tile = document.createElement("canvas");
+  tile.width = tile.height = 180;
+  const brush = tile.getContext("2d"),
+    data = brush.createImageData(180, 180);
+  for (let i = 0; i < data.data.length; i += 4) {
+    let k = Math.random();
+    data.data[i] = k > 0.5 ? 255 : 94;
+    data.data[i + 1] = k > 0.5 ? 248 : 53;
+    data.data[i + 2] = k > 0.5 ? 226 : 32;
+    data.data[i + 3] = Math.random() * 16;
+  }
+  brush.putImageData(data, 0, 0);
+  paper = ctx.createPattern(tile, "repeat");
+}
+window.addEventListener("resize", resize);
+resize();
+function path(d, fill, stroke = ink, w = 6) {
+  const p = new Path2D(d);
+  if (fill) {
+    ctx.fillStyle = fill;
+    ctx.fill(p);
+  }
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = w;
+    ctx.stroke(p);
+  }
+}
+function oval(x, y, rx, ry, color, stroke = null, w = 5, rot = 0) {
+  ctx.beginPath();
+  ctx.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2);
+  ctx.fillStyle = color;
+  ctx.fill();
+  if (stroke) {
+    ctx.lineWidth = w;
+    ctx.strokeStyle = stroke;
+    ctx.stroke();
+  }
+}
+function sides(draw) {
+  ctx.save();
+  draw(1);
+  ctx.scale(-1, 1);
+  draw(-1);
+  ctx.restore();
+}
+function star(x, y, size, col) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(size, size);
+  path(
+    "M0 -1 Q.13 -.16 .78 0 Q.12 .15 0 1 Q-.13 .15 -.78 0 Q-.12 -.17 0 -1",
+    col,
+    null,
+  );
+  ctx.restore();
+}
+function sky(t, h, scroll) {
+  let up = ease((h - 0.25) / 1.7),
+    dark = ease((h - 2.3) / 2.9);
+  ctx.save();
+  if (up > 0) {
+    const table = (width < 700 ? 740 : 762) + scroll;
+    ctx.fillStyle = "rgba(52,26,72," + dark * 0.42 + ")";
+    if (table < 1000) ctx.fillRect(-width / 2, table, width, 1000 - table);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(-width / 2, 0, width, table);
+    ctx.clip();
+    ctx.globalAlpha = up;
+    const g = ctx.createLinearGradient(0, 0, 0, 1000);
+    g.addColorStop(0, "#76bdd6");
+    g.addColorStop(0.65, "#c3e3e3");
+    g.addColorStop(1, "#fff1cc");
+    ctx.fillStyle = g;
+    ctx.fillRect(-width / 2, 0, width, 1000);
+    ctx.globalAlpha = dark;
+    const night = ctx.createLinearGradient(0, 0, 0, 1000);
+    night.addColorStop(0, "#233461");
+    night.addColorStop(0.55, "#415b8d");
+    night.addColorStop(1, "#de9180");
+    ctx.fillStyle = night;
+    ctx.fillRect(-width / 2, 0, width, 1000);
+    if (dark > 0) {
+      for (let i = 1; i <= 90; i++) {
+        let x = width * (((i * 0.61803) % 1) - 0.5),
+          y = (i * 307.56 + h * 63 + scroll * 0.3) % 1000;
+        ctx.globalAlpha = dark * (0.7 + 0.27 * Math.sin(t * 2 + i));
+        if (i % 6 === 0) star(x, y, 6 + (i % 9), "#ffe3a1");
+        else oval(x, y, 1 + (i % 3), 1 + (i % 3), "#fff3d1");
+      }
+      ctx.globalAlpha = dark;
+      let x = width * 0.29,
+        y = 230 + (h - 4) * 72 + scroll * 0.12,
+        r = Math.min(76, width * 0.085);
+      oval(x, y, r, r, "#ffe8ac");
+      oval(x - r * 0.5, y, r * 0.21, r * 0.21, "#f5d192");
+      oval(x - r * 0.3, y - r * 0.42, r * 0.11, r * 0.11, "#f5d192");
+      oval(x + r * 0.4, y + r * 0.43, r * 0.14, r * 0.14, "#f5d192");
+    }
+    for (let i = 0; i < 10; i++) {
+      let x = (i % 2 ? 1 : -1) * width * (0.25 + 0.052 * (i % 5)),
+        y = ((i * 367 + h * 180 + scroll * 0.72) % 1400) - 170;
+      ctx.save();
+      ctx.translate(x, y);
+      let s = (0.58 + 0.14 * (i % 5)) * Math.min(1, width / 1150);
+      ctx.scale(i % 2 ? s : -s, s);
+      ctx.globalAlpha = up * (0.8 - dark * 0.48);
+      path(
+        "M-169 7 Q-181 -5 -152 -9 L-92 -11 Q-84 -46 -43 -39 C-24 -92 63 -95 82 -42 Q118 -47 128 -21 L190 -15 Q216 -6 194 5 Q31 16 -169 7 M-112 25 Q-122 20 -105 17 H35 Q59 23 34 27Z",
+        "#fff9e9",
+        null,
+      );
+      ctx.restore();
+    }
+    ctx.globalAlpha = 0.8 * up;
+    ctx.fillStyle = paper;
+    ctx.fillRect(-width / 2, 0, width, 1000);
+    ctx.restore();
+  }
+  for (let i = 1; i <= 22; i++) {
+    let x = (((i * 0.721) % 1) - 0.5) * width + Math.sin(t * 0.65 + i) * 28;
+    let y = ((i * 137 + t * (18 + (i % 7)) + h * 150 + scroll) % 1030) - 20;
+    let r = (i % 4) + 1.5;
+    ctx.globalAlpha = 0.72;
+    oval(x, y, r, r, "#fffdf2");
+  }
+  ctx.restore();
+}
+function mandarin(x, y, size, angle) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(angle);
+  ctx.scale(size, size);
+  path(
+    "M0 -38 C-34 -55 -63 -27 -57 7 C-52 38 -31 44 0 44 C35 46 59 30 58 -3 C58 -34 31 -51 0 -38Z",
+    "#ff9320",
+    ink,
+    6,
+  );
+  path(
+    "M-54 0 Q-43 31 6 27 Q46 26 54 -11 Q61 38 7 41 Q-50 45 -54 0",
+    "#f67419",
+    null,
+  );
+  path("M-39 -15Q-35 -25 -23 -26", null, "#ffda72", 8);
+  for (const [a, b] of [
+    [19, 9],
+    [35, 4],
+    [31, 18],
+    [15, 23],
+    [-22, 16],
+    [-33, 10],
+  ])
+    oval(a, b, 2.6, 2.3, "#d95611");
+  path("M-11 -34 Q-3 -29 12 -35 M1 -34 Q5 -53 -4 -64", null, ink, 6);
+  path("M2 -50 Q26 -97 82 -70 Q57 -27 2 -50Z", "#72a450", ink, 5.5);
+  path("M4 -50Q33 -60 57 -64", null, "#385631", 4);
+  ctx.restore();
+}
+
+// A double-loop red and gold mizuhiki bow at the waist.
+function bow() {
+  sides(() => {
+    const loop = "M0 3 C18 -37 82 -53 63 -12 Q55 6 6 4 Q34 10 48 39";
+    path(loop, null, "#872e1e", 14);
+    path(loop, null, "#eb472a", 10);
+    path(loop, null, "#ffbd61", 2.5);
+    path("M11 2 Q72 10 144 -13", null, "#a22e1c", 8);
+    path("M11 0 Q76 8 144 -15", null, "#f54a28", 5);
+  });
+  oval(0, 2, 17, 16, "#f5a22c", "#8c3920", 4);
+  oval(-3, 0, 9, 9, "#ffda65");
+}
+function lacquerTray() {
+  oval(0, 34, 265, 30, "#82431940");
+  path(
+    "M-213 6 L-201 34 Q-179 49 0 49 Q180 49 201 34 L213 6Z",
+    "#83261d",
+    ink,
+    6,
+  );
+  path("M-236 -17 L-228 7 C-222 40 221 40 229 7 L236 -17Z", "#c63820", ink, 7);
+  path("M-216 2 C-147 25 154 24 217 2", null, "#ffbd4a", 4);
+  oval(0, -17, 236, 32, "#713621", ink, 6);
+  path(
+    "M-227 -26 L-155 -44 L0 -37 L150 -44 L227 -26 L199 1 L0 16 L-202 2Z",
+    "#fff4d9",
+    "#73331d",
+    4,
+  );
+  path("M-209 -12 L-199 -2 L0 11 L198 -2 L208 -11", null, "#eb4534", 4);
+}
+function rice(d, r) {
+  const grad = ctx.createLinearGradient(-r, 0, r, 0);
+  grad.addColorStop(0, "#f7d9b0");
+  grad.addColorStop(0.16, "#fff6e2");
+  grad.addColorStop(0.46, "#fffdf8");
+  grad.addColorStop(0.74, "#fffaef");
+  grad.addColorStop(1, "#f7d7af");
+  path(d, grad, null);
+  ctx.save();
+  ctx.clip(new Path2D(d));
+  ctx.fillStyle = paper;
+  ctx.fillRect(-r, (-r * 2) / 3 - 100, r * 2, 1300 / mochiScale);
+  ctx.restore();
+  path(d, null, ink, 6.5);
+}
+function littleFace(t, flat) {
+  sides(() => {
+    oval(88, 18, 24, 13, "#ffb3a4", null, 0, -0.06);
+    path("M78 21l4 -8 M90 21l4 -8", null, "#f38779", 3.2);
+    if (flat > 0.65) path("M43 -9L57 1L43 10", null, ink, 6);
+    else if (t % 4.9 > 4.76) path("M42 0L57 0", null, ink, 5);
+    else oval(50, 0, 8.2, 11, ink);
+  });
+  path("M-9 11Q0 13 9 11", null, ink, 6);
+}
+function kagami(t, meters, scroll, rise, age, collapse, progress) {
+  const s = mochiScale;
+  const lift = 1 - Math.exp(-Math.max(0, meters - 0.5) * 0.36);
+  const bounce = phase === "hit" && !calm ? Math.sin(Math.PI * progress) : 0;
+  const flat = collapse;
+  const sw = 1 - 0.2 * lift;
+  const head = (1 - 0.33 * lift) * (1 + 0.2 * flat);
+  const limit = portrait ? 348 : 249;
+  const crown =
+    332 +
+    (base / s - limit / s - 332 - 112 * head) * lift +
+    Math.sin(t * 2.5) * 3 +
+    9 * bounce;
+  const top = -((1 - flat) * crown + flat * 99) - (scroll + rise) / s;
+  const neck = -150 + 108 * flat;
+  const h = neck - top;
+  const orangeScale = (1 - 0.27 * lift) * (1 - 0.11 * bounce);
+  const origin = base + scroll;
+  ctx.save();
+  ctx.translate(0, origin);
+  ctx.scale(s, s);
+  ctx.save();
+  ctx.scale(sw, sw);
+  lacquerTray();
+  ctx.restore();
+  // The lower disc stays on the tray while the upper disc stretches.
+  ctx.save();
+  ctx.scale(sw * (1 + 0.1 * flat), 1 - 0.7 * flat);
+  ctx.translate(0, -88);
+  rice(
+    "M0 -89 C-132 -94 -209 -53 -206 18 Q-204 86 0 88 Q209 88 207 16 C205 -58 127 -89 0 -89Z",
+    211,
+  );
+  path(
+    "M-200 16 C-191 97 187 95 201 12 Q210 83 0 84 Q-202 83 -200 16",
+    "#f4dab4",
+    null,
+  );
+  oval(0, -39, 141, 23, "#e5b7826b");
+  ctx.restore();
+
+  const r = 165 * head;
+  const foot = 152 * sw * (1 + 0.15 * flat);
+  const cap = Math.min(h * 0.6, 115 * head);
+  const lower = Math.min(70, h * 0.38);
+  const bottom = h + 10 * (1 - flat);
+  ctx.save();
+  ctx.translate(0, top);
+  const body = `M0 0
+    C${-r * 0.64} 0 ${-r} ${cap * 0.38} ${-r} ${cap}
+    C${-r} ${cap + (h - cap) * 0.53} ${-foot} ${h - lower * 0.63} ${-foot * 0.92} ${h - lower * 0.46}
+    Q${-foot * 0.66} ${bottom} 0 ${bottom}
+    Q${foot * 0.66} ${bottom} ${foot * 0.92} ${h - lower * 0.46}
+    C${foot} ${h - lower * 0.63} ${r} ${cap + (h - cap) * 0.53} ${r} ${cap}
+    C${r} ${cap * 0.38} ${r * 0.64} 0 0 0 Z`;
+  rice(body, Math.max(r, foot));
+  const faceY = Math.min(h * 0.54, 104 * head);
+  ctx.save();
+  ctx.translate(0, faceY);
+  ctx.scale(head, head * (1 - flat * 0.47));
+  littleFace(t, flat);
+  ctx.restore();
+  // Short glints travel along the sides of the rice as the camera climbs.
+  if (h > 415) {
+    ctx.save();
+    ctx.clip(new Path2D(body));
+    ctx.globalAlpha = ease((h - 415) / 120);
+    for (
+      let i = Math.floor((h - faceY - 74) / 186);
+      i > 0 && h - i * 186 < 1000 / s;
+      i--
+    ) {
+      const y = h - i * 186;
+      const x = (i % 2 ? 1 : -1) * r * 0.72;
+      oval(x, y, 5, 19, "#eed6b6");
+      oval(x, y + 30, 4, 5, "#eed6b6");
+    }
+    ctx.restore();
+  }
+  ctx.restore();
+  ctx.save();
+  ctx.translate(0, neck + 7);
+  ctx.scale(sw, sw * (1 - 0.56 * flat));
+  bow();
+  ctx.restore();
+  if (phase !== "snap") {
+    oval(0, top + 5, 55 * orangeScale, 8 * orangeScale, "#edc38b99");
+    mandarin(
+      0,
+      top - 34 * orangeScale - 10 * bounce,
+      orangeScale,
+      0.045 * Math.sin(t * 2.5) + 0.13 * bounce,
+    );
+    sides((sign) => {
+      if (scroll > 0 && sign < 0) return;
+      const x = r + 66,
+        y = top + faceY + (sign > 0 ? 29 : -35);
+      star(x, y, 24 + 3 * Math.sin(t * 3), "#ef9e20");
+      star(x + 32, y - 40, 12, "#fff1aa");
+      if (bounce > 0) {
+        ctx.save();
+        ctx.translate(x - 10, top);
+        ctx.scale(bounce, bounce);
+        const marks = "M0 -16L19 -44 M10 1L46 -9 M12 19L34 27";
+        path(marks, null, "#823119", 12);
+        path(marks, null, "#ffce58", 8);
+        ctx.restore();
+      }
+    });
+  } else {
+    const fall = calm ? 1 : clamp(age / 0.58);
+    const roll = calm ? 1 : clamp((age - 0.58) / 0.52);
+    const left = Math.min(304, (width * 0.39) / s - 56);
+    const x = -left * (0.78 * fall + 0.22 * roll * (2 - roll));
+    const y0 = -(crown + 34 * orangeScale);
+    const y =
+      y0 +
+      (-5 - y0) * fall * fall -
+      140 * fall * (1 - fall) -
+      Math.abs(Math.sin(roll * Math.PI * 2)) * 52 * (1 - roll);
+    oval(x, 35, 51, 9, "#88412347");
+    mandarin(x, y, orangeScale, -3.2 * fall - 1.3 * roll);
+  }
+  ctx.restore();
+  altitudeMarks(flightMeters, origin + s * (top + faceY), scroll);
+}
+
+const unitsPerMeter = 0.55;
+function altitudeMarks(meters, faceY, scroll) {
+  if (scroll <= 0) return;
+  const x = -Math.min(290, width * 0.35);
+  const size = Math.min(28, width * 0.046);
+  ctx.save();
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.font = size + "px Fredoka, sans-serif";
+  for (
+    let m = Math.max(500, Math.floor((meters - 1500) / 500) * 500);
+    m <= Math.min(maxMeters, meters + 500);
+    m += 500
+  ) {
+    const y = faceY + (meters - m) * unitsPerMeter;
+    ctx.globalAlpha =
+      ease(scroll / 80) *
+      ease((y - (portrait ? 250 : 165)) / 80) *
+      ease((840 - y) / 90);
+    const label = m + " m";
+    const w = ctx.measureText(label).width / 2 + size * 0.55;
+    ctx.beginPath();
+    ctx.roundRect(x - w, y - size * 0.8, w * 2, size * 1.6, size * 0.8);
+    ctx.fillStyle = "#263553b8";
+    ctx.fill();
+    ctx.fillStyle = "#fff6d5";
+    ctx.fillText(label, x, y);
+    star(x + w + size * 0.45, y, size * 0.43, "#ffcf59");
+  }
+  ctx.restore();
+}
+function celebrate(age) {
+  if (calm || age > 1.8) return;
+  ctx.save();
+  ctx.globalAlpha = 1 - ease((age - 1) / 0.8);
+  const span = Math.min(width * 0.42, 560);
+  for (let i = 1; i < 54; i++) {
+    let speed = (i * 0.618) % 1;
+    let x =
+      (i % 2 ? 1 : -1) * (mochiScale * 104 + span * age * (0.2 + 0.65 * speed));
+    let y =
+      base -
+      120 * mochiScale -
+      (530 + ((i * 47) % 400)) * age +
+      510 * age * age;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(i + age * 6);
+    ctx.fillStyle = ["#ffc547", "#ff7252", "#fff1b8", "#f9a1a6"][i % 4];
+    ctx.fillRect(-6, -9, 12 * Math.sin(i + age * 12), 16);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+function draw(now){
+  const t=calm?0:now/1000;
+  ctx.setTransform(scale,0,0,scale,canvas.width/2,0);
+  ctx.clearRect(-width/2,0,width,1000);
+  ctx.lineJoin=ctx.lineCap="round";
+  sky(t,0,0);
+  if(width<=700)base=714;
+  kagami(t,0.5,0,0,0,0,0);
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<!--
+Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The MochiyPop Project Authors (https://github.com/fontdasu/Mochiypop)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+--></body></html>
+
